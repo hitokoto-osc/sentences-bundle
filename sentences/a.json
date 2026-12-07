@@ -20928,5 +20928,19 @@
     "commit_from": "web",
     "created_at": "1796647994",
     "length": 13
+  },
+  {
+    "id": 13671,
+    "uuid": "69d42338-4169-4446-ae67-44b9cb8ac403",
+    "hitokoto": "温水同学，我告诉你，女孩子分为两种：不是青梅竹马，就是偷腥猫。",
+    "type": "a",
+    "from": "败犬女主太多了！",
+    "from_who": "八奈见杏菜",
+    "creator": "奇迹的下雨天",
+    "creator_uid": 21405,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796649124",
+    "length": 31
   }
 ]
