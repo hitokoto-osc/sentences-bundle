@@ -20900,5 +20900,19 @@
     "commit_from": "web",
     "created_at": "1796438858",
     "length": 20
+  },
+  {
+    "id": 13668,
+    "uuid": "a9b69d27-b8c2-4ac0-9ec4-0d26c7a94f93",
+    "hitokoto": "据说高中恋爱的情侣，七成会在一年内分手。剩下的等到毕业之后，也基本都会分手。即便如此，人们还是会被恋爱冲昏头脑。",
+    "type": "a",
+    "from": "败犬女主太多了",
+    "from_who": "温水和彦",
+    "creator": "奇迹的下雨天",
+    "creator_uid": 21405,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796630302",
+    "length": 56
   }
 ]
