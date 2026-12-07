@@ -20956,5 +20956,19 @@
     "commit_from": "web",
     "created_at": "1796649978",
     "length": 24
+  },
+  {
+    "id": 13677,
+    "uuid": "a5fb7065-2b4c-43a7-9fec-ad12bba76e42",
+    "hitokoto": "在告白之前需要经过两到三年的朋友时期吧？确认对彼此都有好感后，这下才能告白。",
+    "type": "a",
+    "from": "败犬女主太多了",
+    "from_who": "雨森焚火",
+    "creator": "奇迹的下雨天",
+    "creator_uid": 21405,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796654475",
+    "length": 38
   }
 ]
