@@ -1678,5 +1678,61 @@
     "commit_from": "web",
     "created_at": "1796707522",
     "length": 26
+  },
+  {
+    "id": 13689,
+    "uuid": "1a0a1b38-b955-4e55-a90c-e9b250b26a33",
+    "hitokoto": "一条君，我喜欢你，从很久很久以前，一直一直都喜欢你。",
+    "type": "b",
+    "from": "伪恋",
+    "from_who": "小野寺小咲",
+    "creator": "奇迹的下雨天",
+    "creator_uid": 21405,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796707631",
+    "length": 26
+  },
+  {
+    "id": 13690,
+    "uuid": "e5adc2bb-0e97-46bd-b5e9-e9aefd2bd0b6",
+    "hitokoto": "没有规定说，对方已经有喜欢的人，就不能去喜欢、去争取。",
+    "type": "b",
+    "from": "伪恋",
+    "from_who": "古味直志",
+    "creator": "奇迹的下雨天",
+    "creator_uid": 21405,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796707740",
+    "length": 27
+  },
+  {
+    "id": 13691,
+    "uuid": "61141ee3-e180-4251-9aac-9b888a6636d7",
+    "hitokoto": "喜欢一个人的判断方法：遇到开心的小事，第一个想要分享的人是谁？那个人就是你喜欢的人。",
+    "type": "b",
+    "from": "伪恋",
+    "from_who": "舞子集",
+    "creator": "奇迹的下雨天",
+    "creator_uid": 21405,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796707797",
+    "length": 42
+  },
+  {
+    "id": 13692,
+    "uuid": "77a95be6-2037-4080-8ea0-de81ec5b9e9c",
+    "hitokoto": "我从来没有打算要喜欢上谁。",
+    "type": "b",
+    "from": "伪恋",
+    "from_who": "鸫诚士郎",
+    "creator": "奇迹的下雨天",
+    "creator_uid": 21405,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796707863",
+    "length": 13
   }
 ]
