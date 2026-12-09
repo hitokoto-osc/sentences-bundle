@@ -28530,5 +28530,19 @@
     "commit_from": "web",
     "created_at": "1796855276",
     "length": 21
+  },
+  {
+    "id": 13713,
+    "uuid": "d4a18818-f317-40c4-8b45-ac02f55daa2f",
+    "hitokoto": "原来暗恋也不过是一件这么难过的小事。",
+    "type": "d",
+    "from": "暗恋这件难过的小事",
+    "from_who": "孟栀晚",
+    "creator": "铃初亿",
+    "creator_uid": 21314,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796855340",
+    "length": 18
   }
 ]
