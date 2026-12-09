@@ -21838,5 +21838,19 @@
     "commit_from": "web",
     "created_at": "1796433147",
     "length": 20
+  },
+  {
+    "id": 13709,
+    "uuid": "b02f7a0e-9b93-4482-afe3-8341b024d0ab",
+    "hitokoto": "心跳不会说谎，陈逾征爱余诺。",
+    "type": "f",
+    "from": "微博(是心跳说谎超话)",
+    "from_who": null,
+    "creator": "铃初亿",
+    "creator_uid": 21314,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796855058",
+    "length": 14
   }
 ]
