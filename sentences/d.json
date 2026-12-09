@@ -28376,5 +28376,61 @@
     "commit_from": "web",
     "created_at": "1796654071",
     "length": 43
+  },
+  {
+    "id": 13701,
+    "uuid": "8bbef98c-2cf7-454d-8b06-c7f4faa7d476",
+    "hitokoto": "你的那个朋友赵暖橙，遇见了一个不太好的人。",
+    "type": "d",
+    "from": "偏偏宠爱",
+    "from_who": "藤萝为枝",
+    "creator": "铃初亿",
+    "creator_uid": 21314,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796825021",
+    "length": 21
+  },
+  {
+    "id": 13702,
+    "uuid": "b770243b-b65a-436f-a2f8-e7fde3818eaa",
+    "hitokoto": "倪迦，我对你够好了。",
+    "type": "d",
+    "from": "痛仰",
+    "from_who": "黄三",
+    "creator": "铃初亿",
+    "creator_uid": 21314,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796825053",
+    "length": 10
+  },
+  {
+    "id": 13703,
+    "uuid": "049bdf2a-3f78-498b-8474-d2cdd064b2af",
+    "hitokoto": "许随，你不黯淡，你是我的星。",
+    "type": "d",
+    "from": "告白",
+    "from_who": "应橙",
+    "creator": "铃初亿",
+    "creator_uid": 21314,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796825139",
+    "length": 14
+  },
+  {
+    "id": 13704,
+    "uuid": "11c3cbdf-64da-46ec-93f4-e7adcb6d2a7f",
+    "hitokoto": "这么多年我还是只喜欢你。",
+    "type": "d",
+    "from": "难哄",
+    "from_who": "竹已",
+    "creator": "铃初亿",
+    "creator_uid": 21314,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796825179",
+    "length": 12
   }
 ]
