@@ -1,83 +1,109 @@
 {
-  "protocol_version": "1.0.0",
-  "bundle_version": "1.0.1418",
-  "updated_at": 1796863575548,
+  "protocol_version": "1.0.1",
+  "bundle_version": "1.0.1419",
+  "updated_at": 1797073534018,
   "categories": {
     "path": "./categories.json",
-    "timestamp": 1597712000881
+    "timestamp": 1597712000881,
+    "sha256": "JtM5+jju4nHETLrFJnQOvc096/h9FLRDJtfxJMLBitg=",
+    "size": 2741
   },
   "sentences": [
     {
       "name": "动画",
       "key": "a",
       "path": "./sentences/a.json",
-      "timestamp": 1619244060706
+      "timestamp": 1797073534018,
+      "sha256": "bl+5npRUJB6O454NfBBJcUTzTXo2rYtVFMIdzqncxTg=",
+      "size": 591422
     },
     {
       "name": "漫画",
       "key": "b",
       "path": "./sentences/b.json",
-      "timestamp": 1619024460747
+      "timestamp": 1619024460747,
+      "sha256": "cLpDzfCkZ2ifNzXiHF3hgLPzXW8DCTnPA4Vzqst6ZQk=",
+      "size": 50312
     },
     {
       "name": "游戏",
       "key": "c",
       "path": "./sentences/c.json",
-      "timestamp": 1619244060714
+      "timestamp": 1619244060714,
+      "sha256": "xcExGjDkc4WWD8t2QsZjIh9uphwo1wei5Omc5mUS1L8=",
+      "size": 470407
     },
     {
       "name": "文学",
       "key": "d",
       "path": "./sentences/d.json",
-      "timestamp": 1619064060716
+      "timestamp": 1797073534018,
+      "sha256": "QGp7lf6Y7X/BUfGF0blv14gp+1HtaGIXvcVDiHgzcDY=",
+      "size": 827546
     },
     {
       "name": "原创",
       "key": "e",
       "path": "./sentences/e.json",
-      "timestamp": 1619244060721
+      "timestamp": 1797073534018,
+      "sha256": "UcIdMIYOUhMKU18LgfT39ia6tJ1rLhJibcPP3G+oyxA=",
+      "size": 575775
     },
     {
       "name": "网络",
       "key": "f",
       "path": "./sentences/f.json",
-      "timestamp": 1619244060725
+      "timestamp": 1619244060725,
+      "sha256": "jTTXlHXNpf8jTPDvlqciHgmKarOQbLisoor4OMjRO1Q=",
+      "size": 592537
     },
     {
       "name": "其他",
       "key": "g",
       "path": "./sentences/g.json",
-      "timestamp": 1618740060803
+      "timestamp": 1618740060803,
+      "sha256": "+6YqwznfLq6e0BeHCxDi7DHN6/mhOk7dAKcZVDy8dX0=",
+      "size": 720591
     },
     {
       "name": "影视",
       "key": "h",
       "path": "./sentences/h.json",
-      "timestamp": 1619064060744
+      "timestamp": 1619064060744,
+      "sha256": "XgaiPNF5MwkvxW+5F0929dmUSTb5FeZLpAc+45BQiqg=",
+      "size": 79507
     },
     {
       "name": "诗词",
       "key": "i",
       "path": "./sentences/i.json",
-      "timestamp": 1619096460750
+      "timestamp": 1619096460750,
+      "sha256": "tAKh8yfBTF7JA0pQKACekpKLyJYAQrvDy6qZvHUdcvg=",
+      "size": 284740
     },
     {
       "name": "网易云",
       "key": "j",
       "path": "./sentences/j.json",
-      "timestamp": 1619024460770
+      "timestamp": 1619024460770,
+      "sha256": "sJabtJ6qdZQYD8MdGacHvIGENIjslUCruyPgr98nL7o=",
+      "size": 56317
     },
     {
       "name": "哲学",
       "key": "k",
       "path": "./sentences/k.json",
-      "timestamp": 1619064060752
+      "timestamp": 1619064060752,
+      "sha256": "UMOCPQbdzQFeydDPVrIR0TnpSU1Ygcf0cdqJTA9xGEo=",
+      "size": 124837
     },
     {
       "name": "抖机灵",
       "key": "l",
       "path": "./sentences/l.json",
-      "timestamp": 1619024460771
+      "timestamp": 1619024460771,
+      "sha256": "x28HZ1LGEPxyVfm5VcRfoRbBcOhXOaIdREYy0lfdZ7w=",
+      "size": 35018
     }
   ]
 }

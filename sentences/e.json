@@ -20886,5 +20886,19 @@
     "commit_from": "web",
     "created_at": "1796861406",
     "length": 23
+  },
+  {
+    "id": 13718,
+    "uuid": "fd4c3100-3f58-4d9c-a0ba-15d2025f0cd0",
+    "hitokoto": "荧屏曾许共白头，指尖轻点断前愁。昔日甜言犹在耳，今朝冷语已成囚。红圈一现情何寄，黑名单中恨难收。莫道键端缘尽处，夜深犹梦旧时柔。",
+    "type": "e",
+    "from": "地球 OL",
+    "from_who": "白桜詩",
+    "creator": "白桜詩",
+    "creator_uid": 21416,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796968973",
+    "length": 64
   }
 ]

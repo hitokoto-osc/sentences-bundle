@@ -28558,5 +28558,33 @@
     "commit_from": "web",
     "created_at": "1796863436",
     "length": 20
+  },
+  {
+    "id": 13716,
+    "uuid": "67051a3a-bd91-41ab-a1f2-29f0cb3080ce",
+    "hitokoto": "我不能露出一点马脚，让付雪梨知道我喜欢她。",
+    "type": "d",
+    "from": "等风热吻你",
+    "from_who": "唧唧的猫",
+    "creator": "铃初亿",
+    "creator_uid": 21314,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796941775",
+    "length": 21
+  },
+  {
+    "id": 13717,
+    "uuid": "0a44bd79-1524-4d7f-b11e-928d86481cdf",
+    "hitokoto": "败降不是败将，是败给你温霜降。",
+    "type": "d",
+    "from": "难哄",
+    "from_who": "竹已",
+    "creator": "铃初亿",
+    "creator_uid": 21314,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1796941987",
+    "length": 15
   }
 ]
