@@ -16938,5 +16938,47 @@
     "commit_from": "web",
     "created_at": "1795614279",
     "length": 25
+  },
+  {
+    "id": 13720,
+    "uuid": "70a5d8a8-4909-459c-8df2-2124e5673158",
+    "hitokoto": "哼，远远比不上我珍藏的华丽棋具啊。",
+    "type": "c",
+    "from": "原神",
+    "from_who": "女士",
+    "creator": "奇迹的下雨天",
+    "creator_uid": 21405,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797159433",
+    "length": 17
+  },
+  {
+    "id": 13721,
+    "uuid": "3e45914b-fc14-4068-ab2c-3ea6f13b4258",
+    "hitokoto": "神之心已在枫丹彻底失去意义，那不如趁此机会满足愚人众的要求，免去更多不必要的周旋。",
+    "type": "c",
+    "from": "原神",
+    "from_who": "那维莱特",
+    "creator": "奇迹的下雨天",
+    "creator_uid": 21405,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797159729",
+    "length": 41
+  },
+  {
+    "id": 13722,
+    "uuid": "2e8d8d4d-f15c-4ec9-b295-bbe5614837ad",
+    "hitokoto": "于我而言，神之心相当于元素增幅器。不过我平时用不到它，就像你们知道的那样……我觉得我还挺强的。",
+    "type": "c",
+    "from": "原神",
+    "from_who": "玛薇卡",
+    "creator": "奇迹的下雨天",
+    "creator_uid": 21405,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797159836",
+    "length": 47
   }
 ]
