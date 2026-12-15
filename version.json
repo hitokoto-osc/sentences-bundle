@@ -1,7 +1,7 @@
 {
   "protocol_version": "1.0.1",
-  "bundle_version": "1.0.1421",
-  "updated_at": 1797166110791,
+  "bundle_version": "1.0.1422",
+  "updated_at": 1797329384145,
   "categories": {
     "path": "./categories.json",
     "timestamp": 1597712000881,
@@ -37,9 +37,9 @@
       "name": "文学",
       "key": "d",
       "path": "./sentences/d.json",
-      "timestamp": 1797073534018,
-      "sha256": "QGp7lf6Y7X/BUfGF0blv14gp+1HtaGIXvcVDiHgzcDY=",
-      "size": 827546
+      "timestamp": 1797329384145,
+      "sha256": "RZlKF36U46nZ2L+wS+OuycJfIhmIzxgteNSLR7famhg=",
+      "size": 827921
     },
     {
       "name": "原创",

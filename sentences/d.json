@@ -28586,5 +28586,19 @@
     "commit_from": "web",
     "created_at": "1796941987",
     "length": 15
+  },
+  {
+    "id": 13724,
+    "uuid": "cecfd685-c784-4823-93ba-2c212dbbb0ce",
+    "hitokoto": "是飞机降落地面，也是爱降临心间。",
+    "type": "d",
+    "from": "从万米高空降临",
+    "from_who": "左岸",
+    "creator": "拜託",
+    "creator_uid": 21426,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797323535",
+    "length": 16
   }
 ]
