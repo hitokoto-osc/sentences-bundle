@@ -1,7 +1,7 @@
 {
   "protocol_version": "1.0.1",
-  "bundle_version": "1.0.1425",
-  "updated_at": 1797420082338,
+  "bundle_version": "1.0.1426",
+  "updated_at": 1797420688585,
   "categories": {
     "path": "./categories.json",
     "timestamp": 1597712000881,
@@ -53,9 +53,9 @@
       "name": "网络",
       "key": "f",
       "path": "./sentences/f.json",
-      "timestamp": 1619244060725,
-      "sha256": "jTTXlHXNpf8jTPDvlqciHgmKarOQbLisoor4OMjRO1Q=",
-      "size": 592537
+      "timestamp": 1797420688585,
+      "sha256": "9GSYVdXcJIJq0EOPl3QIXO/pPr0581OU3jCFXVPfZoI=",
+      "size": 592888
     },
     {
       "name": "其他",
