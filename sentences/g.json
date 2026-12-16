@@ -26822,5 +26822,19 @@
     "commit_from": "web",
     "created_at": "1797419598",
     "length": 15
+  },
+  {
+    "id": 13729,
+    "uuid": "f0cc8865-f932-4248-a327-c126a4f630e9",
+    "hitokoto": "也想要名垂青史，偏人们却只传颂有关天才的故事。",
+    "type": "g",
+    "from": "譬如我",
+    "from_who": "姜洄",
+    "creator": "kuijiajie",
+    "creator_uid": 21427,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797422175",
+    "length": 23
   }
 ]
