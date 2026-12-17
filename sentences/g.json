@@ -26836,5 +26836,19 @@
     "commit_from": "web",
     "created_at": "1797422175",
     "length": 23
+  },
+  {
+    "id": 13734,
+    "uuid": "61ce6bbe-cb06-4c6f-87e8-de83c22220d3",
+    "hitokoto": "Cause we are the heroes of this world!",
+    "type": "g",
+    "from": "凹凸世界第二季OP-亡命之徒",
+    "from_who": "星星泉",
+    "creator": "kuijiajie",
+    "creator_uid": 21427,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797510453",
+    "length": 38
   }
 ]
