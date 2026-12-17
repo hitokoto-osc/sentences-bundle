@@ -1,7 +1,7 @@
 {
   "protocol_version": "1.0.1",
-  "bundle_version": "1.0.1429",
-  "updated_at": 1797510713327,
+  "bundle_version": "1.0.1430",
+  "updated_at": 1797511927612,
   "categories": {
     "path": "./categories.json",
     "timestamp": 1597712000881,
@@ -29,9 +29,9 @@
       "name": "游戏",
       "key": "c",
       "path": "./sentences/c.json",
-      "timestamp": 1797160051312,
-      "sha256": "4eTIHHa9bqTVINJ1Mk6ODupOZ6GYw6JbUVN0MeH2KAk=",
-      "size": 471703
+      "timestamp": 1797511927612,
+      "sha256": "d+MVhLRg1IYvBtkbQRDgEdkUWCnO0tdAeavlXK551a4=",
+      "size": 472079
     },
     {
       "name": "文学",
