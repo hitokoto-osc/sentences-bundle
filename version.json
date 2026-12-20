@@ -1,7 +1,7 @@
 {
   "protocol_version": "1.0.1",
-  "bundle_version": "1.0.1433",
-  "updated_at": 1797588667592,
+  "bundle_version": "1.0.1434",
+  "updated_at": 1797771844157,
   "categories": {
     "path": "./categories.json",
     "timestamp": 1597712000881,
@@ -77,9 +77,9 @@
       "name": "诗词",
       "key": "i",
       "path": "./sentences/i.json",
-      "timestamp": 1797417052944,
-      "sha256": "jqCxl8Ame1NjtdzfG1xL7sKxq58FKGQzb7kuVnFp8I8=",
-      "size": 285098
+      "timestamp": 1797771844157,
+      "sha256": "xOLM47baskBDfP2idEFlsr847xyDpn3Y3rXPRft08h8=",
+      "size": 285513
     },
     {
       "name": "网易云",

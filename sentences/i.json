@@ -10652,5 +10652,19 @@
     "commit_from": "web",
     "created_at": "1797416964",
     "length": 14
+  },
+  {
+    "id": 13741,
+    "uuid": "2294e653-b220-4240-91bc-851ebde3b713",
+    "hitokoto": "弃我去者，昨日之日不可留；乱我心者，今日之日多烦忧。",
+    "type": "i",
+    "from": "宣州谢朓楼饯别校书叔云",
+    "from_who": "李白",
+    "creator": "tql1",
+    "creator_uid": 17972,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797771515",
+    "length": 26
   }
 ]
