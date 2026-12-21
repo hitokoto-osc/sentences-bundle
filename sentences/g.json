@@ -26864,5 +26864,19 @@
     "commit_from": "web",
     "created_at": "1797858197",
     "length": 30
+  },
+  {
+    "id": 13743,
+    "uuid": "7e2399ad-4602-4b82-bc70-5d1590e5d112",
+    "hitokoto": "They say they'll give you all that you want, and I'll be waiting in the shadow of the sun.",
+    "type": "g",
+    "from": "Shadow of the Sun",
+    "from_who": "Max Elto",
+    "creator": "kuijiajie",
+    "creator_uid": 21427,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1797858415",
+    "length": 90
   }
 ]
