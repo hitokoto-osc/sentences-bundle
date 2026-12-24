@@ -16994,5 +16994,19 @@
     "commit_from": "web",
     "created_at": "1797511293",
     "length": 49
+  },
+  {
+    "id": 13745,
+    "uuid": "b2ad7c82-e373-4e2c-ba64-a42bb5abc626",
+    "hitokoto": "人类会出生两次，第一次是为了存在，第二次是为了活着。",
+    "type": "c",
+    "from": "酒鬼女神的酒诡",
+    "from_who": "梵·醺儿",
+    "creator": "DiamondPie",
+    "creator_uid": 19882,
+    "reviewer": 20537,
+    "commit_from": "web",
+    "created_at": "1798110612",
+    "length": 26
   }
 ]
